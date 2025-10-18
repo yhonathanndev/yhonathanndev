@@ -7,8 +7,6 @@ I’m a **Software Developer** from **Peru** 🇵🇪 with around **8 years of e
 I enjoy writing clean and efficient code, applying good practices like **SOLID principles**, **Clean Architecture**, and **Design Patterns**.  
 I like learning new technologies, solving real-world problems, and applying what I learn to real projects.
 
----
-
 ### 👨‍💻 What I'm focusing on
 
 - 🌱 Currently learning:
@@ -16,11 +14,8 @@ I like learning new technologies, solving real-world problems, and applying what
   - React  
   - Microservices  
   - PostgreSQL
-  -  
 
 - 🤝 Looking to collaborate on **open-source** or **team projects** where I can grow and share knowledge.
-
----
 
 ## 🛠️ My Skills Include
 
@@ -60,8 +55,6 @@ I like learning new technologies, solving real-world problems, and applying what
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" width="40" height="40" style="margin-right: 15px;" alt="Visual Studio" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="40" height="40" style="margin-right: 15px;" alt="VS Code" />
 </p>
-
----
 
 ⭐ **Fun Fact:**  
 I started programming because I love creating things that make people’s work easier. Now I’m working hard to improve my English and connect with international teams.
